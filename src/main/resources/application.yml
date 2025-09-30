@@ -1,0 +1,7 @@
+server:
+  port: 8088
+  servlet:
+    context-path: /ministry-of-justice/api/v1
+spring:
+  application:
+    name: ministry-of-justice
